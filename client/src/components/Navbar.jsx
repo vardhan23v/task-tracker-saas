@@ -1,4 +1,4 @@
-import { Bell, User, Zap, LogOut } from 'lucide-react';
+import { Bell, User, Gem, LogOut } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
@@ -28,7 +28,7 @@ const Navbar = () => {
       {/* Logo & Brand */}
       <div className="flex items-center gap-3">
         <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center shadow-lg shadow-emerald-500/20">
-          <Zap className="w-5 h-5 text-white" />
+          <Gem className="w-5 h-5 text-white" />
         </div>
         <div className="hidden sm:block">
           <h1 className="text-lg font-bold bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-teal-400">
