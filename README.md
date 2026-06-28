@@ -1,5 +1,7 @@
 # Premium SaaS Task Tracker
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Live%20on%20Vercel-success?style=for-the-badge&logo=vercel)](https://task-tracker-rose-ten-60.vercel.app)
+
 A production-ready, beautiful task management application built with the MERN stack. Designed with a focus on UI/UX, it features glassmorphism aesthetics, smooth Framer Motion animations, and responsive design.
 
 ## Features
